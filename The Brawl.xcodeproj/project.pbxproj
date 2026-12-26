@@ -14,6 +14,8 @@
 		4C10F01527555A03003E5DF2 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C10F01427555A03003E5DF2 /* Persistence.swift */; };
 		4C10F01827555A03003E5DF2 /* The_Brawl.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 4C10F01627555A03003E5DF2 /* The_Brawl.xcdatamodeld */; };
 		4C10F02127555B76003E5DF2 /* WoodFight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C10F02027555B76003E5DF2 /* WoodFight.swift */; };
+		4CB1000227555B76003E5DF2 /* BrawlEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB1000127555B76003E5DF2 /* BrawlEngine.swift */; };
+		4CB1000427555B76003E5DF2 /* BrawlGameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB1000327555B76003E5DF2 /* BrawlGameModel.swift */; };
 		4C10F02327555C1B003E5DF2 /* launcherGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C10F02227555C1B003E5DF2 /* launcherGame.swift */; };
 		4C10F02527555C53003E5DF2 /* Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C10F02427555C53003E5DF2 /* Data.swift */; };
 		4C10F02727555CD0003E5DF2 /* gameViewTwoP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C10F02627555CD0003E5DF2 /* gameViewTwoP.swift */; };
@@ -37,6 +39,8 @@
 		4C10F01427555A03003E5DF2 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
 		4C10F01727555A03003E5DF2 /* The_Brawl.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = The_Brawl.xcdatamodel; sourceTree = "<group>"; };
 		4C10F02027555B76003E5DF2 /* WoodFight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WoodFight.swift; sourceTree = "<group>"; };
+		4CB1000127555B76003E5DF2 /* BrawlEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrawlEngine.swift; sourceTree = "<group>"; };
+		4CB1000327555B76003E5DF2 /* BrawlGameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrawlGameModel.swift; sourceTree = "<group>"; };
 		4C10F02227555C1B003E5DF2 /* launcherGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = launcherGame.swift; sourceTree = "<group>"; };
 		4C10F02427555C53003E5DF2 /* Data.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data.swift; sourceTree = "<group>"; };
 		4C10F02627555CD0003E5DF2 /* gameViewTwoP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = gameViewTwoP.swift; sourceTree = "<group>"; };
@@ -107,6 +111,8 @@
 			isa = PBXGroup;
 			children = (
 				4C10F02027555B76003E5DF2 /* WoodFight.swift */,
+				4CB1000127555B76003E5DF2 /* BrawlEngine.swift */,
+				4CB1000327555B76003E5DF2 /* BrawlGameModel.swift */,
 				4C10F02427555C53003E5DF2 /* Data.swift */,
 				4CDD33E527675E20006AD0B5 /* shakeReceive.swift */,
 			);
@@ -238,6 +244,8 @@
 				4C10F02C27555D4D003E5DF2 /* gamerInfo.swift in Sources */,
 				4C10F02727555CD0003E5DF2 /* gameViewTwoP.swift in Sources */,
 				4C10F02127555B76003E5DF2 /* WoodFight.swift in Sources */,
+				4CB1000227555B76003E5DF2 /* BrawlEngine.swift in Sources */,
+				4CB1000427555B76003E5DF2 /* BrawlGameModel.swift in Sources */,
 				4C10F02A27555D1B003E5DF2 /* centerScreen.swift in Sources */,
 				4CDD33E627675E20006AD0B5 /* shakeReceive.swift in Sources */,
 			);
